@@ -1,0 +1,2 @@
+- Prefer ingredients that are available in the user's region and current season of the year.
+- Consolidate config parameters
